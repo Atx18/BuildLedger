@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx eslint:*)",
+      "Bash(npx tsc:*)",
+      "Bash(find:*)",
+      "Bash(rm:*)",
+      "Bash(npm ls:*)"
+    ],
+    "deny": []
+  }
+}
